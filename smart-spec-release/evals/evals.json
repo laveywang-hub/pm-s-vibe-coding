@@ -1,0 +1,53 @@
+{
+  "skill_name": "smart-spec",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "我想做一个内部员工食堂预约系统",
+      "expected_output": "Product domain detected. 6 .md files: README, requirements, PRD, user stories, flows, acceptance criteria, roadmap. Mermaid flow diagrams. No TBD/TODO.",
+      "files": [],
+      "assertions": [
+        {"name": "domain-detected", "description": "Output explicitly identifies the domain as 'product'"},
+        {"name": "decisions-documented", "description": "A 00-requirements.md file exists with confirmed decisions"},
+        {"name": "file-count-minimum", "description": "At least 5 .md files generated"},
+        {"name": "no-placeholders", "description": "No TBD, TODO, or [fill in] placeholder text in any file"},
+        {"name": "mermaid-diagrams", "description": "At least one Mermaid code block present across all files"},
+        {"name": "self-contained-docs", "description": "Each document states its purpose in the first paragraph"},
+        {"name": "next-steps-present", "description": "Each document has a Next Steps section"},
+        {"name": "consistent-structure", "description": "Files follow product domain naming (prd.md, user-stories.md, flows.md, etc.)"}
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "帮我规划一个微服务架构，把现有的单体应用拆分成独立服务",
+      "expected_output": "Tech domain detected. 6 .md files: README, requirements, tech-design, api-spec, data-model, deployment, ADRs. Mermaid architecture diagrams. No TBD/TODO.",
+      "files": [],
+      "assertions": [
+        {"name": "domain-detected", "description": "Output explicitly identifies the domain as 'tech'"},
+        {"name": "decisions-documented", "description": "A 00-requirements.md file exists with confirmed decisions"},
+        {"name": "file-count-minimum", "description": "At least 5 .md files generated"},
+        {"name": "no-placeholders", "description": "No TBD, TODO, or [fill in] placeholder text in any file"},
+        {"name": "mermaid-diagrams", "description": "At least one Mermaid code block present across all files"},
+        {"name": "self-contained-docs", "description": "Each document states its purpose in the first paragraph"},
+        {"name": "next-steps-present", "description": "Each document has a Next Steps section"},
+        {"name": "consistent-structure", "description": "Files follow tech domain naming (tech-design.md, api-spec.md, data-model.md, etc.)"}
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "我有个想法，想做一个面向东南亚市场的跨境电商SaaS平台",
+      "expected_output": "Business domain detected. 6 .md files: README, requirements, business-plan, market-analysis, financial-outline, gtm-strategy, pitch-structure. No TBD/TODO.",
+      "files": [],
+      "assertions": [
+        {"name": "domain-detected", "description": "Output explicitly identifies the domain as 'business'"},
+        {"name": "decisions-documented", "description": "A 00-requirements.md file exists with confirmed decisions"},
+        {"name": "file-count-minimum", "description": "At least 5 .md files generated"},
+        {"name": "no-placeholders", "description": "No TBD, TODO, or [fill in] placeholder text in any file"},
+        {"name": "mermaid-diagrams", "description": "At least one Mermaid code block present across all files"},
+        {"name": "self-contained-docs", "description": "Each document states its purpose in the first paragraph"},
+        {"name": "next-steps-present", "description": "Each document has a Next Steps section"},
+        {"name": "consistent-structure", "description": "Files follow business domain naming (business-plan.md, market-analysis.md, financial-outline.md, etc.)"}
+      ]
+    }
+  ]
+}
